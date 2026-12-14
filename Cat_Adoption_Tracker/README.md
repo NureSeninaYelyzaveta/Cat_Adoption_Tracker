@@ -1,7 +1,7 @@
 ****Cat Adoption Tracker**** --- UX/UI-проєкт інформаційної системи для
 відстеження та управління заявками на адопцію котів із притулку.
 
-Відеозвіт для захисту:
+Відеозвіт для захисту: https://drive.google.com/file/d/1lH8TFQ2L0F4916XTNmR05lSvD6aOuUAt/view?usp=sharing 
 
 UX/UI-макет у Figma:
 [**https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-%E2%80%94-UX-UI**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI)[**--low-fi-**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI–low-fi-)**
