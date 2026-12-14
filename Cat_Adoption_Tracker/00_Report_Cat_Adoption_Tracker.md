@@ -2565,7 +2565,8 @@ Q-01.
 Tracker --- UX/UI» (посилання:
 <https://chatgpt.com/share/6af5cd50-35b4-83ed-8b64-990fb41db13c>); на
 старті до чату додано SRS v0.1. Запит F1 використано в агенті Figma
-([https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-%E2%80%94-UX-UI--low-fi-](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI–low-fi-)).
+ [Cat Adoption Tracker --- UX/UI
+(low-fi)](https://www.figma.com/design/Icv2cxBZxIXAyaNUXGSPdw/Cat-Adoption-Tracker-%E2%80%94-UX-UI?node-id=0-1&p=f&t=cqkzvRsejeIEy09s-0). 
 Для кожного запиту подано текст, що надсилався, результат і рішення.
 Відступи від методики: И.5а, И.8а і доповнений И.7. Запит И.9
 підготовлено, але не надсилалося AI-агенту Figma через вичерпання
