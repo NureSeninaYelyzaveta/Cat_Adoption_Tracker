@@ -4,8 +4,8 @@
 Відеозвіт для захисту: https://drive.google.com/file/d/1lH8TFQ2L0F4916XTNmR05lSvD6aOuUAt/view?usp=sharing 
 
 UX/UI-макет у Figma:
-[**https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-%E2%80%94-UX-UI**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI)[**--low-fi-**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI–low-fi-)**
-**
+[[**https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-%E2%80%94-UX-UI**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI)[**--low-fi-**](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI–low-fi-)**
+**](https://www.figma.com/design/Icv2cxBZxIXAyaNUXGSPdw/Cat-Adoption-Tracker-%E2%80%94-UX-UI?node-id=0-1&p=f&t=cqkzvRsejeIEy09s-0) 
 
 Посилання на ChatGPT:
 [**https://chatgpt.com/share/6af5cd50-35b4-83ed-8b64-990fb41db13c**](https://chatgpt.com/share/6af5cd50-35b4-83ed-8b64-990fb41db13c)
