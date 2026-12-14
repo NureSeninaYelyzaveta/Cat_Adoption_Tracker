@@ -186,7 +186,7 @@ AI-агентом Figma за brief зі статусом PARTIAL. Тексти �
 <!-- -->
 
 -   Figma-файл «Cat Adoption Tracker --- UX/UI (low-fi)»
-    ([https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-%E2%80%94-UX-UI](https://www.figma.com/design/vCWdma6pZBNg6hlk6EElFr/Cat-Adoption-Tracker-—-UX-UI)--low-fi)
+   (https://www.figma.com/design/Icv2cxBZxIXAyaNUXGSPdw/Cat-Adoption-Tracker-%E2%80%94-UX-UI?node-id=0-1&p=f&t=cqkzvRsejeIEy09s-0))
     з екранами, станами, модальними вікнами й анотаціями;
 
 <!-- -->
